@@ -1,0 +1,21 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Unused legacy prototypes & extraction scripts (kept locally only)
+legacy_archive/
+
+# Environment & credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*.json
+*secret*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
